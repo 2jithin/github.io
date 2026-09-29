@@ -19,25 +19,6 @@
     });
   }
 
-  const menu = document.querySelector('.menu-toggle');
-  const nav = document.querySelector('.site-nav');
-  if (menu && nav) {
-    menu.hidden = false;
-    root.classList.add('navigation-ready');
-    menu.addEventListener('click', () => {
-      const expanded = menu.getAttribute('aria-expanded') !== 'true';
-      menu.setAttribute('aria-expanded', String(expanded));
-      nav.classList.toggle('is-open', expanded);
-    });
-    nav.addEventListener('keydown', event => {
-      if (event.key === 'Escape') {
-        menu.setAttribute('aria-expanded', 'false');
-        nav.classList.remove('is-open');
-        menu.focus();
-      }
-    });
-  }
-
   const filters = document.querySelector('.project-filters');
   if (filters) {
     const cards = [...document.querySelectorAll('[data-category]')];

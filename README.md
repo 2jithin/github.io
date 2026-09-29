@@ -43,7 +43,7 @@ The files in `images/` are empty placeholders. The site uses CSS and inline SVG 
 - Home leads with infrastructure and operational automation, engineering experience, and an interactive AWS/Azure architecture explorer.
 - Projects can be filtered by cloud platforms, Kubernetes, DevSecOps, observability, and FinOps/SecOps.
 - All pages include a light/dark switch. Light is the default; a visitor’s choice persists locally when browser storage is available.
-- Mobile navigation has a Menu button. Keyboard users can use Tab and Enter throughout; architecture provider tabs also support Left/Right, Home, and End.
+- Navigation tabs stay visible on all screen sizes and wrap into rows on phones. Keyboard users can use Tab and Enter throughout; architecture provider tabs also support Left/Right, Home, and End.
 - Architecture connections have a Pause motion control. Reduced-motion preferences disable animation automatically.
 - Without JavaScript, navigation and all projects remain visible, and both cloud patterns include expandable text explanations.
 - The Resume page offers print-friendly documents and retains the original Word downloads.
@@ -54,7 +54,7 @@ The reference patterns and node explanations live in `index.html`. Each cloud pa
 
 SVG paths declare their endpoints with `data-from` and `data-to`; these must match node IDs within the same panel. `js/architecture.js` handles provider switching, node selection, and motion. Layout and visual styling live in `css/style.css`. These are illustrative patterns, not diagrams of an employer deployment or claims that every service was used on a listed project.
 
-The four-step automation workflow is editorial HTML on Home. Keep it grounded in the resume and documented projects; avoid adding unverified performance or cost-saving figures. Project filter categories are space-separated values in each project card’s `data-category` attribute. `js/site.js` provides filters, theme, navigation, print, and decorative entrance effects.
+The four-step automation workflow is editorial HTML on Home. Keep it grounded in the resume and documented projects; avoid adding unverified performance or cost-saving figures. Project filter categories are space-separated values in each project card’s `data-category` attribute. `js/site.js` provides filters, theme, print, and decorative entrance effects.
 
 ## Publish on GitHub Pages
 
