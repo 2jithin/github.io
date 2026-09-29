@@ -7,10 +7,11 @@
       name="description"
       content="AWS, Microsoft Azure, and Kubernetes certifications held by Jithin C, including DOP-C02 and SAA-C03."
     />
-    <meta name="theme-color" content="#f6f8f5" />
+    <meta name="theme-color" content="#f5f7fb" />
     <title>Certifications | Jithin C</title>
     <link rel="stylesheet" href="css/style.css" />
-  </head>
+    <script src="js/site.js" defer></script>
+</head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
@@ -19,7 +20,8 @@
           ><span class="brand-mark">JC</span
           ><span class="brand-name">Jithin <span>C.</span></span></a
         >
-        <nav class="site-nav" aria-label="Main navigation">
+        <div class="header-controls"><button class="theme-toggle" type="button" hidden aria-pressed="false">Dark mode</button><button class="menu-toggle" type="button" hidden aria-expanded="false" aria-controls="main-navigation">Menu</button></div>
+      <nav id="main-navigation" class="site-nav" aria-label="Main navigation">
           <a href="index.html">Home</a><a href="about.html">About</a
           ><a href="projects.html">Projects</a
           ><a href="certifications.html" aria-current="page">Certifications</a
@@ -31,7 +33,7 @@
     <main id="main-content" class="container" tabindex="-1">
       <section class="page-intro">
         <div class="eyebrow">Credentials</div>
-        <h1>Built on continuous learning.</h1>
+        <h1>Credentials behind the craft.</h1>
         <p class="lead">
           Certifications across cloud architecture, DevOps, Azure, and
           Kubernetes support the work I do in platform engineering.
@@ -281,7 +283,7 @@
         <div>
           <div class="footer-name">Jithin C.</div>
           <p class="footer-note">
-            Cloud platform engineering · DevSecOps · Security · FinOps
+            Cloud platforms · Automation · DevSecOps · FinOps
           </p>
         </div>
         <nav class="footer-links" aria-label="Footer navigation">

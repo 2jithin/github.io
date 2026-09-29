@@ -7,10 +7,11 @@
       name="description"
       content="Explore Jithin C’s work in Azure platforms, Kubernetes, DevSecOps, observability, FinOps, and SecOps."
     />
-    <meta name="theme-color" content="#f6f8f5" />
+    <meta name="theme-color" content="#f5f7fb" />
     <title>Projects | Jithin C</title>
     <link rel="stylesheet" href="css/style.css" />
-  </head>
+    <script src="js/site.js" defer></script>
+</head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
@@ -19,7 +20,8 @@
           ><span class="brand-mark">JC</span
           ><span class="brand-name">Jithin <span>C.</span></span></a
         >
-        <nav class="site-nav" aria-label="Main navigation">
+        <div class="header-controls"><button class="theme-toggle" type="button" hidden aria-pressed="false">Dark mode</button><button class="menu-toggle" type="button" hidden aria-expanded="false" aria-controls="main-navigation">Menu</button></div>
+      <nav id="main-navigation" class="site-nav" aria-label="Main navigation">
           <a href="index.html">Home</a><a href="about.html">About</a
           ><a href="projects.html" aria-current="page">Projects</a
           ><a href="certifications.html">Certifications</a
@@ -31,60 +33,54 @@
     <main id="main-content" class="container" tabindex="-1">
       <section class="page-intro">
         <div class="eyebrow">Selected work</div>
-        <h1>Work that runs in the real world.</h1>
+        <h1>The work behind the platform.</h1>
         <p class="lead">
-          A selection of platform, Kubernetes, delivery, and operations work
-          spanning AWS and Azure.
+          Reusable platforms, automated delivery, and cloud operations across AWS and Azure. Explore how infrastructure as code, GitOps, and operational tooling fit into the work.
         </p>
       </section>
-      <section aria-label="Projects">
+      <section aria-label="Projects"><div class="project-filters" role="group" aria-label="Filter projects" hidden><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="cloud" aria-pressed="false">Cloud Platforms</button><button type="button" data-filter="kubernetes" aria-pressed="false">Kubernetes</button><button type="button" data-filter="devsecops" aria-pressed="false">DevSecOps</button><button type="button" data-filter="observability" aria-pressed="false">Observability</button><button type="button" data-filter="finops" aria-pressed="false">FinOps/SecOps</button></div><p class="filter-status" role="status" hidden></p>
         <div class="grid-2">
-          <article class="card project-card">
+          <article class="card project-card" data-category="cloud">
             <span class="project-type">Cloud platform</span>
             <h3>Azure Platform Accelerator</h3>
-            <p>
-              Reusable cloud platform for enterprise application onboarding.
-            </p>
-            <ul class="tags">
+            <dl class="project-summary"><dt>Purpose</dt><dd>Standardize enterprise application onboarding.</dd><dt>Approach</dt><dd>A reusable Azure platform provides a shared foundation for application teams.</dd></dl>
+            <ul class="tags" aria-label="Technologies and practices">
               <li>Azure</li>
               <li>Platform engineering</li>
             </ul>
           </article>
-          <article class="card project-card">
+          <article class="card project-card" data-category="kubernetes devsecops">
             <span class="project-type">Kubernetes</span>
             <h3>AKS GitOps Platform</h3>
-            <p>ArgoCD based GitOps deployment platform.</p>
-            <ul class="tags">
+            <dl class="project-summary"><dt>Purpose</dt><dd>Manage AKS application delivery through GitOps.</dd><dt>Approach</dt><dd>Use Argo CD to reconcile deployments from version-controlled configuration.</dd></dl>
+            <ul class="tags" aria-label="Technologies and practices">
               <li>AKS</li>
               <li>GitOps</li>
             </ul>
           </article>
-          <article class="card project-card">
+          <article class="card project-card" data-category="devsecops">
             <span class="project-type">DevSecOps</span>
             <h3>DevSecOps CI/CD Pipeline</h3>
-            <p>Security integrated deployment pipeline.</p>
-            <ul class="tags">
+            <dl class="project-summary"><dt>Purpose</dt><dd>Bring security into the delivery workflow.</dd><dt>Approach</dt><dd>Integrate security checks into the CI/CD pipeline alongside deployment steps.</dd></dl>
+            <ul class="tags" aria-label="Technologies and practices">
               <li>CI/CD</li>
               <li>Security</li>
             </ul>
           </article>
-          <article class="card project-card">
+          <article class="card project-card" data-category="observability">
             <span class="project-type">Observability</span>
             <h3>Observability Platform</h3>
-            <p>Prometheus + Grafana + Datadog monitoring stack.</p>
-            <ul class="tags">
+            <dl class="project-summary"><dt>Purpose</dt><dd>Give teams visibility into platform operations.</dd><dt>Approach</dt><dd>Combine Prometheus, Grafana, and Datadog in a monitoring stack.</dd></dl>
+            <ul class="tags" aria-label="Technologies and practices">
               <li>Monitoring</li>
               <li>Operations</li>
             </ul>
           </article>
-          <article class="card project-card">
+          <article class="card project-card" data-category="cloud kubernetes">
             <span class="project-type">Cloud architecture</span>
             <h3>Azure Multi-Cluster HA AKS</h3>
-            <p>
-              High-availability AKS platform using multi-cluster blue-green
-              deployment architecture.
-            </p>
-            <ul class="tags">
+            <dl class="project-summary"><dt>Purpose</dt><dd>Support high availability for AKS applications.</dd><dt>Approach</dt><dd>Use a multi-cluster blue-green deployment architecture.</dd></dl>
+            <ul class="tags" aria-label="Technologies and practices">
               <li>AKS</li>
               <li>Availability</li>
             </ul>
@@ -109,14 +105,11 @@
               ></a>
             </div>
           </article>
-          <article class="card project-card">
+          <article class="card project-card" data-category="finops">
             <span class="project-type">Cloud operations</span>
             <h3>gptAgent - MCP Agent for FinOps &amp; SecOps</h3>
-            <p>
-              Intelligent MCP-based agent for FinOps and SecOps automation,
-              governance, and cloud operations insights.
-            </p>
-            <ul class="tags">
+            <dl class="project-summary"><dt>Purpose</dt><dd>Support cloud governance and operational insight.</dd><dt>Approach</dt><dd>Use an MCP-based agent for FinOps and SecOps automation.</dd></dl>
+            <ul class="tags" aria-label="Technologies and practices">
               <li>FinOps</li>
               <li>SecOps</li>
             </ul>
@@ -173,7 +166,7 @@
         <div>
           <div class="footer-name">Jithin C.</div>
           <p class="footer-note">
-            Cloud platform engineering · DevSecOps · Security · FinOps
+            Cloud platforms · Automation · DevSecOps · FinOps
           </p>
         </div>
         <nav class="footer-links" aria-label="Footer navigation">

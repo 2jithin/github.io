@@ -7,10 +7,11 @@
       name="description"
       content="Read Jithin C’s complete resume and cover letter in the browser, or download the original Word documents."
     />
-    <meta name="theme-color" content="#f6f8f5" />
+    <meta name="theme-color" content="#f5f7fb" />
     <title>Resume &amp; Cover Letter | Jithin C</title>
     <link rel="stylesheet" href="css/style.css" />
-  </head>
+    <script src="js/site.js" defer></script>
+</head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
@@ -19,7 +20,8 @@
           ><span class="brand-mark">JC</span
           ><span class="brand-name">Jithin <span>C.</span></span></a
         >
-        <nav class="site-nav" aria-label="Main navigation">
+        <div class="header-controls"><button class="theme-toggle" type="button" hidden aria-pressed="false">Dark mode</button><button class="menu-toggle" type="button" hidden aria-expanded="false" aria-controls="main-navigation">Menu</button></div>
+      <nav id="main-navigation" class="site-nav" aria-label="Main navigation">
           <a href="index.html">Home</a><a href="about.html">About</a
           ><a href="projects.html">Projects</a
           ><a href="certifications.html">Certifications</a
@@ -67,6 +69,7 @@
             <path d="M5 12h14m-6-6 6 6-6 6" /></svg
         ></a>
       </nav>
+      <button class="print-button button secondary" type="button" hidden>Print documents</button>
       <div class="document-grid">
         <article
           id="resume-document"
@@ -251,7 +254,7 @@
         <div>
           <div class="footer-name">Jithin C.</div>
           <p class="footer-note">
-            Cloud platform engineering · DevSecOps · Security · FinOps
+            Cloud platforms · Automation · DevSecOps · FinOps
           </p>
         </div>
         <nav class="footer-links" aria-label="Footer navigation">
