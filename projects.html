@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Explore Jithin C’s work in Azure platforms, Kubernetes, DevSecOps, observability, FinOps, and SecOps."
+      content="Explore Jithin C’s projects in cloud platforms, Kubernetes, DevSecOps, observability, private AI infrastructure, and FinOps."
     />
     <meta name="theme-color" content="#f5f7fb" />
     <title>Projects | Jithin C</title>
@@ -33,17 +33,52 @@
     <main id="main-content" class="container" tabindex="-1">
       <section class="page-intro">
         <div class="eyebrow">Selected work</div>
-        <h1>The work behind the platform.</h1>
+        <h1>Platform engineering projects.</h1>
         <p class="lead">
-          Reusable platforms, automated delivery, and cloud operations across AWS and Azure. Explore how infrastructure as code, GitOps, and operational tooling fit into the work.
+          Selected work in cloud platforms, secure delivery, and operations. Start with three public projects on model deployment, shared AI access, and traceable cloud cost reporting.
         </p>
+        <a class="text-link" href="https://github.com/2jithin">More projects on GitHub</a>
       </section>
       <section aria-label="Projects"><div class="project-filters" role="group" aria-label="Filter projects" hidden><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="cloud" aria-pressed="false">Cloud Platforms</button><button type="button" data-filter="kubernetes" aria-pressed="false">Kubernetes</button><button type="button" data-filter="devsecops" aria-pressed="false">DevSecOps</button><button type="button" data-filter="observability" aria-pressed="false">Observability</button><button type="button" data-filter="finops" aria-pressed="false">FinOps/SecOps</button></div><p class="filter-status" role="status" hidden></p>
         <div class="grid-2">
+          <article class="card project-card" data-category="cloud kubernetes">
+            <span class="project-type">Kubernetes &amp; GitOps</span>
+            <h3>Pulumi AKS GitOps</h3>
+            <p>Pulumi provisions the Azure Kubernetes cluster, while Argo CD deploys a private model server from Git, keeping infrastructure and application changes separate.</p>
+            <ul class="tags" aria-label="Technologies and practices">
+              <li>AKS</li>
+              <li>Pulumi</li>
+              <li>Argo CD</li>
+              <li>Ollama</li>
+            </ul>
+            <div class="project-foot"><a class="text-link" href="https://github.com/2jithin/pulumi-aks-gitops">Pulumi AKS GitOps on GitHub</a></div>
+          </article>
+          <article class="card project-card" data-category="kubernetes devsecops observability">
+            <span class="project-type">AI infrastructure</span>
+            <h3>AKS LLM Gateway</h3>
+            <p>Teams share a model service through an OpenAI-compatible API with separate usage limits, approved models, and per-team request metrics in Prometheus.</p>
+            <ul class="tags" aria-label="Technologies and practices">
+              <li>Python</li>
+              <li>API gateway</li>
+              <li>Prometheus</li>
+            </ul>
+            <div class="project-foot"><a class="text-link" href="https://github.com/2jithin/aks-llm-gateway">AKS LLM Gateway on GitHub</a></div>
+          </article>
+          <article class="card project-card" data-category="finops">
+            <span class="project-type">Cloud cost analysis</span>
+            <h3>Azure FinOps MCP</h3>
+            <p>A read-only Model Context Protocol (MCP) tool explains changes in cloud spending and traces each total back to the sample billing records.</p>
+            <ul class="tags" aria-label="Technologies and practices">
+              <li>Python</li>
+              <li>MCP</li>
+              <li>FinOps</li>
+            </ul>
+            <div class="project-foot"><a class="text-link" href="https://github.com/2jithin/azure-finops-mcp">Azure FinOps MCP on GitHub</a></div>
+          </article>
           <article class="card project-card" data-category="cloud">
             <span class="project-type">Cloud platform</span>
             <h3>Azure Platform Accelerator</h3>
-            <dl class="project-summary"><dt>Purpose</dt><dd>Standardize enterprise application onboarding.</dd><dt>Approach</dt><dd>A reusable Azure platform provides a shared foundation for application teams.</dd></dl>
+            <p>A reusable Azure foundation gives application teams a consistent way to onboard new services.</p>
             <ul class="tags" aria-label="Technologies and practices">
               <li>Azure</li>
               <li>Platform engineering</li>
@@ -52,7 +87,7 @@
           <article class="card project-card" data-category="kubernetes devsecops">
             <span class="project-type">Kubernetes</span>
             <h3>AKS GitOps Platform</h3>
-            <dl class="project-summary"><dt>Purpose</dt><dd>Manage AKS application delivery through GitOps.</dd><dt>Approach</dt><dd>Use Argo CD to reconcile deployments from version-controlled configuration.</dd></dl>
+            <p>Argo CD keeps application deployments on AKS in sync with version-controlled configuration.</p>
             <ul class="tags" aria-label="Technologies and practices">
               <li>AKS</li>
               <li>GitOps</li>
@@ -61,7 +96,7 @@
           <article class="card project-card" data-category="devsecops">
             <span class="project-type">DevSecOps</span>
             <h3>DevSecOps CI/CD Pipeline</h3>
-            <dl class="project-summary"><dt>Purpose</dt><dd>Bring security into the delivery workflow.</dd><dt>Approach</dt><dd>Integrate security checks into the CI/CD pipeline alongside deployment steps.</dd></dl>
+            <p>Security checks run alongside deployment steps so teams can catch issues in the delivery pipeline.</p>
             <ul class="tags" aria-label="Technologies and practices">
               <li>CI/CD</li>
               <li>Security</li>
@@ -70,7 +105,7 @@
           <article class="card project-card" data-category="observability">
             <span class="project-type">Observability</span>
             <h3>Observability Platform</h3>
-            <dl class="project-summary"><dt>Purpose</dt><dd>Give teams visibility into platform operations.</dd><dt>Approach</dt><dd>Combine Prometheus, Grafana, and Datadog in a monitoring stack.</dd></dl>
+            <p>Prometheus, Grafana, and Datadog give teams visibility into platform operations.</p>
             <ul class="tags" aria-label="Technologies and practices">
               <li>Monitoring</li>
               <li>Operations</li>
@@ -79,12 +114,14 @@
           <article class="card project-card" data-category="cloud kubernetes">
             <span class="project-type">Cloud architecture</span>
             <h3>Azure Multi-Cluster HA AKS</h3>
-            <dl class="project-summary"><dt>Purpose</dt><dd>Support high availability for AKS applications.</dd><dt>Approach</dt><dd>Use a multi-cluster blue-green deployment architecture.</dd></dl>
+            <p>A blue-green architecture uses separate AKS clusters and application-layer routing to switch traffic between environments.</p>
             <ul class="tags" aria-label="Technologies and practices">
               <li>AKS</li>
               <li>Availability</li>
             </ul>
             <div class="project-foot">
+              <a class="text-link" href="https://github.com/2jithin/azureBlueGreenMultiCluster">Blue-green AKS on GitHub</a>
+              <br />
               <a
                 class="text-link"
                 href="https://github.com/2jithin/azureBlueGreenMultiCluster/blob/main/BluegreenArch.png"
@@ -108,7 +145,7 @@
           <article class="card project-card" data-category="finops">
             <span class="project-type">Cloud operations</span>
             <h3>gptAgent - MCP Agent for FinOps &amp; SecOps</h3>
-            <dl class="project-summary"><dt>Purpose</dt><dd>Support cloud governance and operational insight.</dd><dt>Approach</dt><dd>Use an MCP-based agent for FinOps and SecOps automation.</dd></dl>
+            <p>An MCP agent designed to answer cloud cost and security questions while keeping prompts and Azure data inside the cluster.</p>
             <ul class="tags" aria-label="Technologies and practices">
               <li>FinOps</li>
               <li>SecOps</li>
@@ -119,7 +156,7 @@
                 href="https://github.com/2jithin/mcp-agent-finOps-SecOps"
                 target="_blank"
                 rel="noopener noreferrer"
-                >View project repository
+                >FinOps &amp; SecOps agent on GitHub
                 <svg
                   class="icon"
                   viewBox="0 0 24 24"

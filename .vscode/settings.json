@@ -1,0 +1,15 @@
+{
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "prettier.printWidth": 120,
+  "prettier.bracketSpacing": true,
+  "prettier.trailingComma": "none",
+  "prettier.tabWidth": 2,
+  "editor.formatOnSave": true,
+  "editor.formatOnType": true,
+  "[azure-pipelines]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "files.watcherExclude": {
+    "**/target": true
+  }
+}

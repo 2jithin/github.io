@@ -1376,10 +1376,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .project-filters button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
 .project-filters button:hover { border-color: var(--teal); }
 .filter-status { margin: 15px 0 24px; font-size: 12px; }
-.project-summary { margin: 6px 0 12px; }
-.project-summary dt { font-size: 10px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; color: var(--teal); }
-.project-summary dd { font-size: 14px; line-height: 1.75; margin: 5px 0 16px; color: var(--muted); }
-.project-summary dd:last-child { margin-bottom: 0; }
 .credential-group { padding: 24px; border: 1px solid var(--line); border-radius: 20px; background: var(--mint); }
 .credential-card.featured { border-top-color: var(--teal); }
 .credential-card h3 { font-size: 18px; }

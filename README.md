@@ -40,8 +40,8 @@ The files in `images/` are empty placeholders. The site uses CSS and inline SVG 
 
 ## Portfolio experience
 
-- Home leads with infrastructure and operational automation, engineering experience, and an interactive AWS/Azure architecture explorer.
-- Projects can be filtered by cloud platforms, Kubernetes, DevSecOps, observability, and FinOps/SecOps.
+- Home introduces Jithin's platform engineering experience, an interactive AWS/Azure architecture explorer, and three featured public projects.
+- The Projects page curates nine highlights, with direct GitHub links where a public repository is available. Projects can be filtered by cloud platforms, Kubernetes, DevSecOps, observability, and FinOps/SecOps.
 - All pages include a light/dark switch. Light is the default; a visitor’s choice persists locally when browser storage is available.
 - Navigation tabs stay visible on all screen sizes and wrap into rows on phones. Keyboard users can use Tab and Enter throughout; architecture provider tabs also support Left/Right, Home, and End.
 - Architecture connections have a Pause motion control. Reduced-motion preferences disable animation automatically.
